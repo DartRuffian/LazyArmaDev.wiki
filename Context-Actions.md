@@ -2,10 +2,13 @@
 Context action aim to simplify annoying tasks or tasks that could be forgotten.
 
 ## Copy QPATHTOF Path
-Copies a `QPATHTOF` macro to the given file. E.g. using the action on a file located at `addons/data/camo1_co.paa` will copy `QPATHTOF(data\camo1_co.paa)` to your clipboard.
+Copies a `QPATHTOF` macro to the given file. E.g. using the action on a file located at `addons/common/data/camo1_co.paa` will copy `QPATHTOF(data\camo1_co.paa)` to your clipboard.
 
 **Requirements:** Only appears on files/folders in an `addons` folder.
 ![](https://github.com/DartsArmaMods/LazyArmaDev/blob/main/extras/assets/copyMacroPath.gif)
+
+## Copy QPATHTOEF Path
+This works the exact same as the QPATHTOF path, but also includes addon's name. E.g. using the action on a file located at `addons/common/data/camo1_co.paa` will copy `QPATHTOEF(common,data\camo1_co.paa)` to your clipboard.
 
 
 ## Generate XEH_PREP.hpp
