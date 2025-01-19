@@ -11,7 +11,7 @@ Snippets for config are available for both the C++ and [HEMTT](https://marketpla
 2. CfgPatches (Subaddon)
    - This is the same as the regular CfgPatches snippet, but also includes `addonRootClass = QUOTE(ADDON);` and `requiredAddons[] = {QUOTE(ADDON)};`.
 
-A video demonstration of these snippets can be found [here](https://github.com/DartsArmaMods/LazyArmaDev/raw/refs/heads/main/extras/assets/snippetsConfig.mp4)*. GitHub will not embed these videos, this is the best I can do.
+![](https://github.com/DartsArmaMods/LazyArmaDev/blob/main/extras/assets/snippetsConfig.gif?raw=true)
 
 *Note that video may not demonstrate all currently available snippets.
 
@@ -25,6 +25,6 @@ There are also snippets available for the SQF language, with the main ones being
 3. `CBA_settingsInitialized` event handler
    - A CBA custom event handler for when CBA settings have fully initialized.
 
-A video demonstration of these snippets can be found [here](https://github.com/DartsArmaMods/LazyArmaDev/raw/refs/heads/main/extras/assets/snippetsSQF.mp4)*.
+![](https://github.com/DartsArmaMods/LazyArmaDev/blob/main/extras/assets/snippetsSQF.gif?raw=true)
 
 *Note that video may not demonstrate all currently available snippets.
