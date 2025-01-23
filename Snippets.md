@@ -24,6 +24,7 @@ There are also snippets available for the SQF language, with the main ones being
    - A function header following CBA's formatting
 3. `CBA_settingsInitialized` event handler
    - A CBA custom event handler for when CBA settings have fully initialized.
+4. A dropdown box for data types in SQF, like OBJECT, NUMBER, STRING, etc. etc.
 
 ![](https://github.com/DartsArmaMods/LazyArmaDev/blob/main/extras/assets/snippetsSQF.gif?raw=true)
 
