@@ -18,3 +18,9 @@ Generates a `XEH_PREP.hpp` file to compile all valid functions in a given folder
 
 **Requirements:** Only appears on folders named `functions`
 ![](https://github.com/DartsArmaMods/LazyArmaDev/blob/main/extras/assets/createPrepFile.gif)
+
+## Generate Stringtable Key
+Creates a stringtable key in stringtable.xml for the selected text.
+
+**Requirements:** Only appears for files in an `addons` folder. Text must be within an `xSTRING` macro. E.g. `CSTRING(text)`, `LSTRING(text)`, or `LLSTRING(text)`.
+![](https://github.com/DartsArmaMods/LazyArmaDev/blob/main/extras/assets/generateStringtableKey.gif)
