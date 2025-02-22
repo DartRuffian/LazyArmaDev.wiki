@@ -25,6 +25,15 @@ There are also snippets available for the SQF language, with the main ones being
 3. `CBA_settingsInitialized` event handler
    - A CBA custom event handler for when CBA settings have fully initialized.
 4. A dropdown box for data types in SQF, like OBJECT, NUMBER, STRING, etc. etc.
+5. Snippets for common CBA functions:
+   - `CBA_fnc_addPerFrameHandler`
+   - `CBA_fnc_waitAndExecute`
+   - `CBA_fnc_waitUntilAndExecute`
+   - `CBA_fnc_execNextFrame`
+   - `CBA_fnc_addEventHandler`
+   - `CBA_fnc_addPlayerEventHandler`
+   - `CBA_fnc_globalEventJIP` / `CBA_fnc_removeGlobalEventJIP`
+   - `CBA_fnc_progressBar`
 
 ![](https://github.com/DartsArmaMods/LazyArmaDev/blob/main/extras/assets/snippetsSQF.gif?raw=true)
 
