@@ -8,7 +8,10 @@ Copies a `QPATHTOF` macro to the given file. E.g. using the action on a file loc
 ![](https://github.com/DartsArmaMods/LazyArmaDev/blob/main/extras/assets/copyMacroPath.gif)
 
 ## Copy QPATHTOEF Path
-This works the exact same as the QPATHTOF path, but also includes addon's name. E.g. using the action on a file located at `addons/common/data/camo1_co.paa` will copy `QPATHTOEF(common,data\camo1_co.paa)` to your clipboard.
+This works the exact same as the QPATHTOF path, but also includes the addon's name. E.g. using the action on a file located at `addons/common/data/camo1_co.paa` will copy `QPATHTOEF(common,data\camo1_co.paa)` to your clipboard.
+
+## Copy Resolved Path
+This works the exact same as the QPATHTOF path, instead uses the "resolved" path. E.g. using the action on a file located at `addons/common/data/camo1_co.paa` will copy `PREFIX\MAINPREFIX\addons\common\data\camo1_co.paa`. The prefix and main prefix are determined from the `$PBOPREFIX$` file in the given addon.
 
 
 ## Generate XEH_PREP.hpp
